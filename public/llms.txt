@@ -15,7 +15,7 @@ Focus: independent testing · comparison · informed choice.
 - ValueCompass (available now, https://valuecompass.ai): who is behind it, and does that fit your values? Compare AI options on ownership, control and documented commitments, against the priorities you choose.
 - Tool testing (in development): can it do your task, and what will it take? Find out which tools suit a particular task, and what effort, expertise and compromises each one involves.
 
-## Products by Hopperlace (https://hopperlace.ai/products)
+## Products by Hopperlace (https://www.hopperlace.tech/products)
 
 Products for discovery, connection and better decisions — each made for the people who use it. They stand on their own, and building them also informs Hopperlace's core work: systematic AI evaluation.
 
@@ -39,7 +39,7 @@ Products for discovery, connection and better decisions — each made for the pe
 
 Building our own products gives us firsthand experience of choosing tools, designing workflows, checking results and maintaining what we ship. That experience helps us identify the questions worth testing.
 
-### Product help & billing (https://hopperlace.ai/products#support)
+### Product help & billing (https://www.hopperlace.tech/products#support)
 
 Hopperlace operates the products on this page and handles billing for those sold through us. Email hello@hopperlace.ai with the product's name and, for a purchase, the email address you used. We'll reply from Hopperlace.
 
@@ -110,7 +110,7 @@ Hopperlace was founded by Yuyu Shen, a statistically trained data scientist turn
 
 Her research on deference-aware evaluation was accepted at the ICML 2026 Technical AI Governance workshop. She holds CCA-F and CCA-P certifications and writes about technology, agency and better decisions at https://buildwithwhy.com.
 
-Through Hopperlace's product studio, she also designs, builds and operates the company's own products (https://hopperlace.ai/products).
+Through Hopperlace's product studio, she also designs, builds and operates the company's own products (https://www.hopperlace.tech/products).
 
 ### Deference-Aware Evaluation for Human-in-the-Loop AI Systems
 - Author: Yuyu Shen
@@ -119,7 +119,7 @@ Through Hopperlace's product studio, she also designs, builds and operates the c
 - Link: https://osf.io/a69yh/
 - Venue: Technical AI Governance workshop, ICML 2026
 
-## Services (https://hopperlace.ai/services)
+## Services (https://www.hopperlace.tech/services)
 
 From the objective to a system that works. Define what success means, explore what to build or use, and test whether it delivers.
 
@@ -144,7 +144,7 @@ One method, whichever project you choose.
 
 Choose where to start. Pick the situation closest to yours to see what the project covers and what you receive. Scope is agreed for each project.
 
-#### A / A goal or problem: define and test an AI opportunity (https://hopperlace.ai/services#define)
+#### A / A goal or problem: define and test an AI opportunity (https://www.hopperlace.tech/services#define)
 
 Arrive with a business goal or user problem. Work out where AI could help, what to build, and whether it's worthwhile.
 
@@ -165,7 +165,7 @@ The work, step by step:
 4. Build and test a focused prototype against those criteria, where useful.
 5. Recommend what to develop, change or investigate next.
 
-#### B / A provider or tool decision: choose an AI approach (https://hopperlace.ai/services#choose)
+#### B / A provider or tool decision: choose an AI approach (https://www.hopperlace.tech/services#choose)
 
 Decide which provider, tool or system design to use, based on evidence tested on your cases.
 
@@ -192,7 +192,7 @@ How we treat evidence: we distinguish published terms and documentation, provide
 - Our test results — what we observed running each option on your cases.
 - Our conclusions — what we infer from the evidence, marked as judgment.
 
-#### C / An existing feature: improve an existing AI experience (https://hopperlace.ai/services#improve)
+#### C / An existing feature: improve an existing AI experience (https://www.hopperlace.tech/services#improve)
 
 Find what is holding it back for real users, then test and make the changes.
 
@@ -274,8 +274,8 @@ Tell us what you're working on. A few sentences is plenty: an objective or probl
 
 - Email: hello@hopperlace.ai
 - Discuss your project: mailto:hello@hopperlace.ai
-- Website: https://hopperlace.ai
-- Products: https://hopperlace.ai/products
+- Website: https://www.hopperlace.tech
+- Products: https://www.hopperlace.tech/products
 - Product help & billing: hello@hopperlace.ai
 - Product: https://valuecompass.ai
 - Founder's writing: https://buildwithwhy.com

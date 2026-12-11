@@ -39,13 +39,13 @@ export const metadata: Metadata = {
   openGraph: {
     title,
     description,
-    url: "https://hopperlace.ai/services",
+    url: "https://www.hopperlace.tech/services",
     siteName: "Hopperlace",
     type: "website",
     locale: "en_US",
   },
   twitter: { card: "summary_large_image", title, description },
-  alternates: { canonical: "https://hopperlace.ai/services" },
+  alternates: { canonical: "https://www.hopperlace.tech/services" },
 };
 
 /* ─── Local primitives ─── */

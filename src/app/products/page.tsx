@@ -33,13 +33,13 @@ export const metadata: Metadata = {
   openGraph: {
     title,
     description,
-    url: "https://hopperlace.ai/products",
+    url: "https://www.hopperlace.tech/products",
     siteName: "Hopperlace",
     type: "website",
     locale: "en_US",
   },
   twitter: { card: "summary_large_image", title, description },
-  alternates: { canonical: "https://hopperlace.ai/products" },
+  alternates: { canonical: "https://www.hopperlace.tech/products" },
 };
 
 /* ─── Local primitives ─── */
@@ -331,13 +331,13 @@ const categories: {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  "@id": "https://hopperlace.ai/products#webpage",
-  url: "https://hopperlace.ai/products",
+  "@id": "https://www.hopperlace.tech/products#webpage",
+  url: "https://www.hopperlace.tech/products",
   name: title,
   description,
   inLanguage: "en",
-  isPartOf: { "@id": "https://hopperlace.ai/#website" },
-  publisher: { "@id": "https://hopperlace.ai/#organization" },
+  isPartOf: { "@id": "https://www.hopperlace.tech/#website" },
+  publisher: { "@id": "https://www.hopperlace.tech/#organization" },
   mainEntity: {
     "@type": "ItemList",
     itemListElement: [
@@ -387,7 +387,7 @@ const jsonLd = {
       position: i + 1,
       item: {
         "@type": "SoftwareApplication",
-        publisher: { "@id": "https://hopperlace.ai/#organization" },
+        publisher: { "@id": "https://www.hopperlace.tech/#organization" },
         ...item,
       },
     })),

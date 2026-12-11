@@ -7,7 +7,7 @@ const description =
   "Hopperlace helps people choose and use AI through systematic, practical evaluation. Our product studio also builds products for discovery, connection and better decisions. ValueCompass, which you can use today, adds research on the companies behind AI tools.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://hopperlace.ai"),
+  metadataBase: new URL("https://www.hopperlace.tech"),
   title,
   description,
   keywords: [
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   openGraph: {
     title,
     description,
-    url: "https://hopperlace.ai",
+    url: "https://www.hopperlace.tech",
     siteName: "Hopperlace",
     type: "website",
     locale: "en_US",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     description,
   },
   alternates: {
-    canonical: "https://hopperlace.ai",
+    canonical: "https://www.hopperlace.tech",
   },
   robots: {
     index: true,
