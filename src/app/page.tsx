@@ -32,9 +32,9 @@ const jsonLd = {
   "@graph": [
     {
       "@type": ["Organization", "ProfessionalService"],
-      "@id": "https://hopperlace.ai/#organization",
+      "@id": "https://www.hopperlace.tech/#organization",
       name: "Hopperlace",
-      url: "https://hopperlace.ai",
+      url: "https://www.hopperlace.tech",
       slogan: "Choose AI for what you want to do — and what matters to you.",
       knowsAbout: [
         "AI tool comparison",
@@ -67,7 +67,7 @@ const jsonLd = {
             name: "Define and test an AI opportunity",
             description:
               "Arrive with a business goal or user problem. Work out where AI could help, what to build, and whether it’s worthwhile. You receive an outcome and product brief, a workflow and system design, an evaluation plan, and a prototype and findings where appropriate.",
-            url: "https://hopperlace.ai/services#define",
+            url: "https://www.hopperlace.tech/services#define",
           },
         },
         {
@@ -77,7 +77,7 @@ const jsonLd = {
             name: "Choose an AI approach",
             description:
               "Decide which provider, tool or system design to use, based on evidence tested on your cases. You receive a comparison of the shortlisted options on your own cases, a recommended approach and system design, and integration prototypes where agreed.",
-            url: "https://hopperlace.ai/services#choose",
+            url: "https://www.hopperlace.tech/services#choose",
           },
         },
         {
@@ -87,7 +87,7 @@ const jsonLd = {
             name: "Improve an existing AI experience",
             description:
               "Find what is holding it back for real users, then test and make the changes. You receive a diagnosis supported by real examples, a check on whether your metrics reflect useful outcomes, tested or implemented changes where agreed, and evidence of their effect.",
-            url: "https://hopperlace.ai/services#improve",
+            url: "https://www.hopperlace.tech/services#improve",
           },
         },
       ],
@@ -99,27 +99,27 @@ const jsonLd = {
       url: VALUECOMPASS_URL,
       applicationCategory: "BrowserApplication",
       operatingSystem: "Web",
-      publisher: { "@id": "https://hopperlace.ai/#organization" },
+      publisher: { "@id": "https://www.hopperlace.tech/#organization" },
       description:
         "ValueCompass helps you examine the companies behind AI products and compare options against your values. Explore ownership, control, dependencies and documented policies, with sources and clear gaps in the research.",
     },
     {
       "@type": "WebSite",
-      "@id": "https://hopperlace.ai/#website",
+      "@id": "https://www.hopperlace.tech/#website",
       name: "Hopperlace",
-      url: "https://hopperlace.ai",
+      url: "https://www.hopperlace.tech",
       inLanguage: "en",
-      publisher: { "@id": "https://hopperlace.ai/#organization" },
+      publisher: { "@id": "https://www.hopperlace.tech/#organization" },
     },
     {
       "@type": "WebPage",
-      "@id": "https://hopperlace.ai/#webpage",
-      url: "https://hopperlace.ai",
+      "@id": "https://www.hopperlace.tech/#webpage",
+      url: "https://www.hopperlace.tech",
       name: "Hopperlace — AI tool comparison & values-based choice",
       inLanguage: "en",
-      isPartOf: { "@id": "https://hopperlace.ai/#website" },
-      about: { "@id": "https://hopperlace.ai/#organization" },
-      significantLink: "https://hopperlace.ai/llms.txt",
+      isPartOf: { "@id": "https://www.hopperlace.tech/#website" },
+      about: { "@id": "https://www.hopperlace.tech/#organization" },
+      significantLink: "https://www.hopperlace.tech/llms.txt",
     },
     {
       "@type": "ScholarlyArticle",
