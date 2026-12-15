@@ -94,7 +94,7 @@ const jsonLd = {
     },
     {
       "@type": "WebApplication",
-      "@id": "https://valuecompass.ai/#app",
+      "@id": "https://valuecompass.hopperlace.tech/#app",
       name: "ValueCompass",
       url: VALUECOMPASS_URL,
       applicationCategory: "BrowserApplication",
@@ -733,7 +733,7 @@ function ValueCompass() {
             </span>
           </p>
           <p className="text-[13px] text-muted">
-            Opens valuecompass.ai. No account needed.
+            Opens valuecompass.hopperlace.tech. No account needed.
           </p>
         </div>
         <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,360px),1fr))] items-start gap-x-[clamp(40px,6vw,88px)] gap-y-8">

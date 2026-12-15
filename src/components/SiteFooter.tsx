@@ -12,7 +12,7 @@ const footerLinks = [
   { href: "/products", label: "Products" },
   { href: "/products#support", label: "Product help & billing" },
   { href: "/services", label: "Services" },
-  { href: VALUECOMPASS_URL, label: "valuecompass.ai" },
+  { href: VALUECOMPASS_URL, label: "ValueCompass" },
   { href: BUILDWITHWHY_URL, label: "buildwithwhy.com" },
   { href: MAIL_HREF, label: EMAIL },
 ];
