@@ -2,6 +2,6 @@ User-agent: *
 Allow: /
 
 # Plain-text summary of this site, structured for LLMs
-# https://hopperlace.ai/llms.txt
+# https://www.hopperlace.tech/llms.txt
 
-Sitemap: https://hopperlace.ai/sitemap.xml
+Sitemap: https://www.hopperlace.tech/sitemap.xml
